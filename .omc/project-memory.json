@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777382049028,
+  "projectRoot": "/Users/iskursakov/Documents/projects/kumbel/kumbel_map_sample",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "test/widget_test.dart",
+      "accessCount": 3,
+      "lastAccessed": 1777382876462,
+      "type": "file"
+    },
+    {
+      "path": "pubspec.yaml",
+      "accessCount": 2,
+      "lastAccessed": 1777382420009,
+      "type": "file"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "accessCount": 2,
+      "lastAccessed": 1777382444405,
+      "type": "file"
+    },
+    {
+      "path": "ios/Runner/Info.plist",
+      "accessCount": 2,
+      "lastAccessed": 1777382451413,
+      "type": "file"
+    },
+    {
+      "path": "lib/main.dart",
+      "accessCount": 2,
+      "lastAccessed": 1777382621445,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 2,
+      "lastAccessed": 1777382822411,
+      "type": "file"
+    },
+    {
+      "path": "lib/models/place.dart",
+      "accessCount": 1,
+      "lastAccessed": 1777382472284,
+      "type": "file"
+    },
+    {
+      "path": "lib/data/mock_places.dart",
+      "accessCount": 1,
+      "lastAccessed": 1777382491472,
+      "type": "file"
+    },
+    {
+      "path": "lib/widgets/place_details_card.dart",
+      "accessCount": 1,
+      "lastAccessed": 1777382528919,
+      "type": "file"
+    },
+    {
+      "path": "lib/screens/map_screen.dart",
+      "accessCount": 1,
+      "lastAccessed": 1777382591695,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

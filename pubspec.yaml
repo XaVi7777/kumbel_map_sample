@@ -1,0 +1,46 @@
+name: kumbel_map_sample
+description: "Демо-проект для студентов курса Flutter: карта OpenStreetMap с маркерами и карточкой деталей."
+# Этот проект не предназначен для публикации в pub.dev — это учебная демка.
+publish_to: 'none'
+
+# Версия приложения. Формат: <semver>+<номер сборки>.
+# В Android номер сборки = versionCode, версия = versionName.
+# В iOS номер сборки = CFBundleVersion, версия = CFBundleShortVersionString.
+version: 1.0.0+1
+
+environment:
+  # Минимальная версия Dart SDK. Должна совпадать с тем, что отдаёт
+  # `fvm dart --version`. Здесь используем релизный канал Dart 3.9.x
+  # (идёт вместе с Flutter 3.35.x, который мы запинили через FVM).
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Иконки в стиле iOS (Cupertino). Уже включены шаблоном Flutter, оставляем.
+  cupertino_icons: ^1.0.8
+
+  # === Карты ===
+  # flutter_map — самый популярный пакет для рендеринга карт по тайлам
+  # (то есть он берёт картинки кусочков карты с любого OSM-совместимого сервера
+  # и рисует их на Canvas). Это НЕ Google Maps — лицензия и SDK не требуются,
+  # достаточно соблюдать политику использования тайлов выбранного сервера.
+  flutter_map: ^7.0.2
+
+  # latlong2 — простой типобезопасный класс LatLng (широта/долгота),
+  # который используется flutter_map для координат маркеров и центра карты.
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Пакет линтов с рекомендуемыми правилами для Flutter-проектов.
+  flutter_lints: ^5.0.0
+
+# Раздел, специфичный для Flutter-пакетов.
+flutter:
+  # Включаем шрифт Material Icons, чтобы можно было использовать
+  # стандартные иконки из класса Icons.
+  uses-material-design: true

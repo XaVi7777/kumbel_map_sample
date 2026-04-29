@@ -1,0 +1,51 @@
+# =============================================================================
+# Стандартный .gitignore для Flutter-проекта.
+# =============================================================================
+
+# --- Сборочные артефакты Flutter --------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# --- Локальные файлы FVM ----------------------------------------------------
+# .fvmrc коммитим (он пинит версию SDK для всех разработчиков).
+# А вот реальный кэш SDK и симлинк — нет: они большие и переустанавливаются
+# командой `fvm install`.
+.fvm/flutter_sdk
+.fvm/versions
+
+# --- IDE и редакторы --------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# --- macOS / Windows мусор --------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Android ----------------------------------------------------------------
+android/.gradle/
+android/captures/
+android/local.properties
+android/key.properties
+android/**/*.keystore
+android/**/*.jks
+
+# --- iOS / CocoaPods --------------------------------------------------------
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+
+# --- Coverage ---------------------------------------------------------------
+coverage/
